@@ -7,6 +7,10 @@ Data de entrega: 13/08/2026
 Aluno(s):
 Heloisa Rodrigues Mota
 
+<p align="center">
+  <img src="https://i.pinimg.com/originals/27/12/66/271266dd0bc7e09bef419e60b96cf256.gif" width="200">
+</p>
+
 ### Pergunta 1 - O que muda na saída quando você escolhe Escola Pública ou Escola Privada?
 A pública foca mais no currículo padronizado, com apostilas e livros didáticos. As avaliações são bimestrais.
 A privada foca em recursos digitais, com contéudo personalizado. Suas avaliações são constantes, com projetos e atividades online.
